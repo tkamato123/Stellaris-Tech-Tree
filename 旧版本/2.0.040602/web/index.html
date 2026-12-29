@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; img-src 'self' file: blob: data:; style-src 'self' file: 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>群星科技树 2.0.040602 · Stellaris 4.6.2</title>
+<link rel="icon" href="assets/app-icon.png">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="successors.css">
+<link rel="stylesheet" href="requirements.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+      <defs><linearGradient id="steel" x2=".8" y2="1"><stop stop-color="#e5fbff"/><stop offset="1" stop-color="#55acee"/></linearGradient></defs>
+      <g stroke="url(#steel)" stroke-width="1.4"><circle cx="24" cy="24" r="17" stroke-dasharray="21 5.7" transform="rotate(9 24 24)" opacity=".8"/><path d="M4 24l12-3 5-5L24 2l3 14 5 5 12 3-12 3-5 5-3 14-3-14-5-5z"/><path d="M11 11l7 4m12 0 7-4m0 26-7-4m-12 0-7 4"/></g>
+      <path fill="url(#steel)" d="M24 2l2.5 16 5 5L44 24l-13 1.5-5 5L24 46l-2.5-15.5-5-5L4 24l13-1.5 5-5Z"/><path d="M24 19l4 5-4 5-4-5Z" fill="#142945"/>
+    </svg>
+    <h1>群星科技树</h1><span class="version" title="群星科技树 2.0.040602 · 适配《群星》4.6.2">2.0.040602</span>
+  </div>
+  <div class="finder">
+    <span data-i="search"></span><input id="search" type="search" autocomplete="off" spellcheck="false" aria-label="搜索全部科技" placeholder="搜索科技名称、效果或 ID"><kbd>Ctrl K</kbd>
+    <div id="results" class="pop" hidden></div>
+  </div>
+  <div class="tools">
+    <button id="save" title="立即保存 (Ctrl+S)"><i></i><span>自动保存</span></button>
+    <button id="import" class="tool" title="导入游戏 .sav 或科技树 .json"><span data-i="import"></span><span>导入存档</span></button>
+    <button id="archives" class="tool box" title="管理科技树档案"><span data-i="folder"></span><b id="profileName">默认档案</b><span data-i="down"></span></button>
+    <button id="export" class="icon" title="导出档案或图片" aria-label="导出"><span data-i="download"></span></button>
+    <button id="help" class="icon" title="操作帮助与数据来源" aria-label="帮助"><span data-i="help"></span></button>
+  </div>
+</header>
+<nav>
+  <div id="tabs" role="group" aria-label="研究领域"></div>
+  <div id="views">
+    <button id="starred" class="tool" title="所有领域的收藏"><span data-i="star"></span><span>收藏</span></button>
+    <button id="filters" class="tool"><span data-i="filter"></span><span>筛选</span><b id="filterCount" hidden></b></button>
+    <div class="seg"><button id="treeBtn" title="科技树"><span data-i="tree"></span><span>科技树</span></button><button id="listBtn" title="列表"><span data-i="list"></span><span>列表</span></button></div>
+  </div>
+</nav>
+<main>
+  <section id="stage">
+    <div id="canvas" tabindex="0" aria-label="科技树，拖动平移，滚轮缩放">
+      <div id="world"><div id="columns"></div><svg id="lines" xmlns="http://www.w3.org/2000/svg"></svg><div id="cards"></div></div>
+    </div>
+    <div id="tiers"></div>
+    <div id="table" hidden></div>
+    <div id="routebar" hidden></div>
+    <div id="empty" hidden><span data-i="search"></span><h3>没有匹配的科技</h3><button class="box" data-action="reset">清除筛选</button></div>
+    <div id="mapTools">
+      <div class="zoom dock">
+        <button class="icon" data-action="out" title="缩小 (-)"><span data-i="minus"></span></button>
+        <button id="zoom" data-action="one" title="恢复 100%"></button>
+        <button class="icon" data-action="in" title="放大 (+)"><span data-i="plus"></span></button>
+        <i></i><button class="icon" data-action="fit" title="全览 (F)"><span data-i="expand"></span></button>
+        <button class="icon" data-action="center" title="定位选中科技 (C)"><span data-i="locate"></span></button>
+      </div>
+      <div class="mini dock"><canvas id="mini" title="点击或拖动小地图快速平移" width="340" height="184"></canvas><button data-action="minimap" title="收起或展开小地图"><span data-i="map"></span></button></div>
+    </div>
+  </section>
+  <aside id="info" aria-label="科技详情"></aside>
+</main>
+<footer>
+  <div id="progress"></div>
+  <div class="hints"><span data-i="move"></span>拖动平移<span data-i="mouse"></span>滚轮缩放<span data-i="click"></span>右键标记</div>
+  <button id="legend" class="tool"><span data-i="link"></span>连线图例<span data-i="up"></span></button>
+</footer>
+<div id="popover" class="pop" hidden></div>
+<dialog id="dialog"></dialog>
+<div id="toast" role="status" hidden></div>
+<input id="file" type="file" accept=".sav,.json" hidden>
+<script src="data/tech-data.js"></script>
+<script src="save-reader.js"></script>
+<script src="icons.js"></script>
+<script src="layout.js"></script>
+<script src="export-png.js"></script><script src="successors.js"></script>
+<script src="data/conditions.js"></script>
+<script src="requirements.js"></script>
+<script src="app.js"></script>
+</body></html>
+
