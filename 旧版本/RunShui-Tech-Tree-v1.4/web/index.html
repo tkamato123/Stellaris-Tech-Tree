@@ -1,0 +1,248 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: file:; img-src 'self' data: file:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline';">
+  <title>群星科技树</title>
+  <link rel="icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="svg-defs" aria-hidden="true">
+    <defs>
+      <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#fff1c7"/><stop offset=".4" stop-color="#d9b56a"/><stop offset="1" stop-color="#96703a"/>
+      </linearGradient>
+      <radialGradient id="orbGrad" cx="35%" cy="32%" r="70%">
+        <stop offset="0" stop-color="#2b3750"/><stop offset=".7" stop-color="#10131d"/><stop offset="1" stop-color="#06070b"/>
+      </radialGradient>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-save" viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2Z"/><path d="M17 21v-8H7v8M7 3v5h8"/></symbol>
+      <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M19 6l-1 15H6L5 6M10 11v6M14 11v6"/></symbol>
+      <symbol id="i-edit" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+      <symbol id="i-square" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14"/></symbol>
+      <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></symbol>
+      <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+      <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="i-dots" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8Z"/><path d="M19 16v4M17 18h4"/></symbol>
+      <symbol id="i-route" viewBox="0 0 24 24"><circle cx="5" cy="19" r="2"/><circle cx="19" cy="5" r="2"/><path d="M7 19h5a4 4 0 0 0 4-4V9a2 2 0 0 1 2-2h1"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 17l9 5 9-5"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></symbol>
+      <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-atlas" viewBox="0 0 48 48">
+        <circle cx="24" cy="24" r="17" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".35"/>
+        <circle cx="24" cy="24" r="11" fill="none" stroke="currentColor" stroke-width=".8" opacity=".22"/>
+        <path d="M24 8v32M8 24h32" stroke="currentColor" stroke-width=".5" opacity=".2"/>
+        <circle cx="24" cy="24" r="4.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <circle cx="24" cy="9" r="2" fill="currentColor"/><circle cx="38" cy="31" r="1.8" fill="currentColor"/>
+        <circle cx="11" cy="15" r="1.7" fill="currentColor"/><circle cx="33" cy="39" r="1.8" fill="currentColor"/>
+        <path d="M24 13.5 30 21l-6 7.5L18 21Z" fill="none" stroke="currentColor" stroke-width=".8" opacity=".5"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div id="splash" class="splash">
+    <canvas id="splashStars"></canvas>
+    <div class="splash-nebula"></div>
+    <div class="splash-planet"></div>
+    <div class="splash-orbit orbit-a"></div>
+    <div class="splash-orbit orbit-b"></div>
+    <div class="splash-corner top-left"></div>
+    <div class="splash-corner top-right"></div>
+    <div class="splash-corner bottom-left"></div>
+    <div class="splash-corner bottom-right"></div>
+
+    <header class="splash-top">
+      <div class="brand-mini">
+        <svg class="brand-mark"><use href="#i-atlas"></use></svg>
+        <div><strong>群星科技树</strong><span>STELLARIS TECH ATLAS</span></div>
+      </div>
+      <div class="splash-top-right">
+        <span class="live-dot"></span>
+        <span>QUAD-LATERAL DATABASE ONLINE</span>
+        <span class="slash">/</span>
+        <span>v1.4</span>
+      </div>
+    </header>
+
+    <div class="splash-main">
+      <section class="hero">
+        <div class="hero-kicker"><span></span>STELLARIS · 科技档案</div>
+        <h1 class="mega-title"><span class="cn">群星</span><span class="line"></span><span class="cn gold">科技树</span></h1>
+        <div class="hero-en">THE COMPLETE TECHNOLOGY ATLAS</div>
+        <p class="hero-copy">将物理学、社会学、工程学、事件科技四棵科技树收束于同一座档案库。<br>逐棵浏览、标记学习，让已走过的科技路线在星海间亮起。</p>
+        <div class="hero-actions">
+          <button id="startBtn" class="btn-primary">
+            <span class="btn-deco"></span>
+            <span class="btn-label">开始</span>
+            <svg><use href="#i-chevron"></use></svg>
+          </button>
+          <button id="openFolderBtn" class="btn-ghost"><svg><use href="#i-folder"></use></svg>存档目录</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="splashNodeCount">682</strong><span>科技节点</span></div>
+          <div class="stat-rule"></div>
+          <div><strong>04</strong><span>研究领域</span></div>
+          <div class="stat-rule"></div>
+          <div><strong>06</strong><span>科技层级</span></div>
+        </div>
+      </section>
+
+      <section class="holo-stage" aria-hidden="true">
+        <div class="holo-ring ring-1"></div>
+        <div class="holo-ring ring-2"></div>
+        <div class="holo-ring ring-3"></div>
+        <div class="holo-sweep"></div>
+        <svg class="holo-lines" viewBox="0 0 520 520">
+          <g fill="none" stroke="#a56cff" stroke-width="1" opacity=".28">
+            <path d="M260 260 164 137M260 260 389 178M260 260 405 347M260 260 164 400M260 260 104 266"/>
+          </g>
+          <g fill="none" stroke="#ffd15c" stroke-width="1.5" opacity=".9">
+            <path d="M164 137 389 178"/>
+          </g>
+          <g>
+            <circle cx="164" cy="137" r="4" fill="#a56cff"/><circle cx="389" cy="178" r="4" fill="#a56cff"/>
+            <circle cx="405" cy="347" r="4" fill="#a56cff"/><circle cx="164" cy="400" r="4" fill="#a56cff"/>
+            <circle cx="104" cy="266" r="4" fill="#a56cff"/>
+            <circle cx="260" cy="260" r="7" fill="#ffd15c"/>
+            <circle cx="260" cy="260" r="15" fill="none" stroke="#ffd15c" opacity=".35"/>
+            <circle cx="164" cy="137" r="11" fill="none" stroke="#ffd15c" opacity=".7"/>
+            <circle cx="389" cy="178" r="11" fill="none" stroke="#ffd15c" opacity=".7"/>
+          </g>
+        </svg>
+        <div class="holo-center"><span>04</span><small>TREES</small></div>
+        <div class="holo-tag tag-physics"><i></i><span>PHYSICS</span><small>物理学</small><b id="splashPhysicsCount">155</b></div>
+        <div class="holo-tag tag-society"><i></i><span>SOCIETY</span><small>社会学</small><b id="splashSocietyCount">229</b></div>
+        <div class="holo-tag tag-engineering"><i></i><span>ENGINEERING</span><small>工程学</small><b id="splashEngineeringCount">191</b></div>
+        <div class="holo-tag tag-events"><i></i><span>EVENTS</span><small>事件科技</small><b id="splashEventsCount">107</b></div>
+        <div class="holo-caption">QUAD-LATERAL RESEARCH MATRIX</div>
+      </section>
+    </div>
+
+    <footer class="splash-bottom">
+      <div class="recent-wrap">
+        <div class="eyebrow-sm">RECENT ARCHIVES <span>最近档案</span></div>
+        <div id="splashRecent" class="splash-recent"><span class="empty-mini">尚无存档 · 点击开始创建第一棵科技树</span></div>
+      </div>
+      <div class="splash-footnote"><span class="gold-dot"></span>数据来源：灰机wiki 群星中文维基 · 本地离线运行</div>
+    </footer>
+  </div>
+
+  <div id="app" class="app hidden">
+    <header class="titlebar">
+      <div class="titlebar-drag">
+        <div class="tb-brand"><svg><use href="#i-atlas"></use></svg><span>群星科技树</span><i></i><small>STELLARIS TECH ATLAS</small></div>
+      </div>
+      <div class="tb-current"><span id="tbStateDot" class="save-dot"></span><span id="tbTreeName">未命名科技树</span><small id="tbSaveState">所有更改已保存</small></div>
+      <div class="window-controls">
+        <button id="winMin" title="最小化"><svg><use href="#i-minus"></use></svg></button>
+        <button id="winMax" title="最大化"><svg><use href="#i-square"></use></svg></button>
+        <button id="winClose" class="close" title="关闭"><svg><use href="#i-close"></use></svg></button>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <aside class="sidebar">
+        <div class="side-brand">
+          <div class="side-emblem"><svg><use href="#i-atlas"></use></svg></div>
+          <div class="side-brand-text"><strong>群星科技树</strong><span>TECH ATLAS / CN</span></div>
+        </div>
+
+        <button id="newTreeBtn" class="new-tree-btn"><svg><use href="#i-plus"></use></svg><span>新建科技树</span><kbd>N</kbd></button>
+
+        <div class="side-section-head">
+          <span>科技树档案</span>
+          <span id="treeCountBadge" class="count-badge">00</span>
+        </div>
+        <div id="treeList" class="tree-list"></div>
+
+        <div class="side-spacer"></div>
+        <div class="side-legend-mini">
+          <div><span class="legend-line blue"></span>蓝实线 · 同领域前置</div>
+          <div><span class="legend-line red"></span>红虚线 · 跨领域前置</div>
+          <div><span class="legend-line orange"></span>橙虚线 · 可选前置</div>
+          <div><span class="legend-line yellow"></span>黄线 · 双方均已学习</div>
+        </div>
+        <button id="storageBtn" class="storage-card">
+          <div class="storage-icon"><svg><use href="#i-folder"></use></svg></div>
+          <div><span>本地存档</span><small id="storagePath">科技树存档</small></div>
+          <svg class="chev"><use href="#i-chevron"></use></svg>
+        </button>
+        <div class="side-foot"><span id="sideDataCount">加载中</span><span>·</span><span>v1.4.0</span></div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="tree-heading">
+            <div class="eyebrow-sm">CURRENT ARCHIVE <span>当前科技树</span></div>
+            <div class="tree-heading-row">
+              <h2 id="treeTitle">未命名科技树</h2>
+              <button id="renameTitleBtn" class="icon-btn subtle" title="重命名"><svg><use href="#i-edit"></use></svg></button>
+            </div>
+          </div>
+
+          <div class="top-stats" id="topStats"></div>
+
+          <div class="search-box">
+            <svg><use href="#i-search"></use></svg>
+            <input id="searchInput" type="text" placeholder="搜索科技 / SEARCH" autocomplete="off" spellcheck="false">
+            <kbd>Ctrl K</kbd>
+            <div id="searchResults" class="search-results hidden"></div>
+          </div>
+
+          <div class="top-actions">
+            <button id="exportBtn" class="icon-btn" title="导出图片"><svg><use href="#i-image"></use></svg></button>
+            <button id="saveBtn" class="save-btn"><svg><use href="#i-save"></use></svg><span>保存</span></button>
+          </div>
+        </header>
+
+        <nav class="domain-tabs" id="domainTabs">
+          <div class="domain-tab-list"></div>
+          <div class="domain-tab-actions">
+            <button id="variantToggleBtn" class="tab-action" title="显示 / 隐藏替换科技"><svg><use href="#i-layers"></use></svg><span>替换科技</span></button>
+            <button id="focusBranchBtn" class="tab-action" title="定位当前勾选科技及其下一级"><svg><use href="#i-target"></use></svg><span>定位</span></button>
+            <button id="fitAllBtn" class="tab-action" title="全览当前科技树"><svg><use href="#i-expand"></use></svg><span>全览</span></button>
+          </div>
+        </nav>
+
+        <div class="stage">
+          <aside id="techPanel" class="tech-panel"></aside>
+          <div class="graph-main">
+            <div id="domainGrid" class="domain-grid"></div>
+            <div class="workbench-foot">
+              <div class="wb-hint"><span class="mouse-icon"></span>拖动平移<span class="sep">/</span>滚轮缩放<span class="sep">/</span>点击科技查看介绍并勾选已学习</div>
+              <div class="wb-scale"><span id="globalSelectionState">未选择科技</span><span class="sep">·</span><span id="globalRouteCount">已学习 0 项</span></div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div id="toastStack" class="toast-stack"></div>
+  <div id="tooltip" class="tech-tooltip hidden"></div>
+
+  <div id="modalLayer" class="modal-layer hidden">
+    <div class="modal-backdrop"></div>
+    <div id="modalCard" class="modal-card"></div>
+  </div>
+
+  <script src="data/tech-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+
+
+
+
