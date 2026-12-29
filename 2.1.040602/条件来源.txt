@@ -1,0 +1,103 @@
+﻿群星科技树 2.1.040602　｜　数据与条件来源
+
+基础科技数据使用 Stellaris Tech Tree 4.6.1。沿用 v2.2 的科技 ID 与原图标资源，补充两项前置与一项重复研究标记。
+条件只在详情中展示。多种获取途径可以并存。抽取条件与提示不影响手动标记或存档进度。
+
+4.6.2 更新及数据范围
+https://steamcommunity.com/games/281990/announcements/detail/687524138834726267
+https://steamdb.info/patchnotes/27144646/
+https://stellarisdb.com/about
+https://stellarisdb.com/technologies
+https://voidpedia.com/en/tech-tree/
+https://github.com/AgentMystia/StellarisTechTree
+https://qunxing.huijiwiki.com/wiki/科技树
+
+前置及重复科技
+https://voidpedia.com/en/database/technologies/cryostasis-1/
+https://voidpedia.com/en/database/technologies/planetary-engineering/
+https://voidpedia.com/en/database/technologies/cosmogenesis-thesis/
+
+解锁和生物舰船部件
+https://qunxing.huijiwiki.com/wiki/Data%3ATechnology/tech_starfire_cannon.json
+https://qunxing.huijiwiki.com/wiki/Item%3ATechnology/tech_ideology_projection_2
+https://qunxing.huijiwiki.com/wiki/Item%3AStarbase_modules/arkship_galactic_hall
+https://qunxing.huijiwiki.com/wiki/舰船部件/反应堆
+https://qunxing.huijiwiki.com/wiki/舰船部件/作战电脑
+https://qunxing.huijiwiki.com/wiki/舰船部件/亚光速推进器
+https://qunxing.huijiwiki.com/wiki/Item%3AComponent_templates/BIO_JUMP_DRIVE_1
+https://qunxing.huijiwiki.com/wiki/成就
+https://qunxing.huijiwiki.com/wiki/Item%3AEvents/shroud.3115
+
+4.6.1 科技条件与抽取限制
+https://github.com/LindaKuiper/stellaris-tech-tree/tree/master/corona-borealis-4.6.1
+https://qunxing.huijiwiki.com/wiki/科技
+https://gamerofpassion.com/stellaris-tech-tree/
+
+补充核对条目与解锁途径
+https://qunxing.huijiwiki.com/wiki/Item%3ATechnology/tech_galactic_halls
+https://qunxing.huijiwiki.com/wiki/Data%3ATechnology/tech_federation_code.json
+https://qunxing.huijiwiki.com/wiki/Data%3ATechnology/tech_gravity_wells.json
+https://qunxing.huijiwiki.com/wiki/Data%3ATechnology/tech_mine_volatile_motes.json
+https://qunxing.huijiwiki.com/wiki/Data%3ATechnology/tech_fe_lab_1.json
+https://qunxing.huijiwiki.com/wiki/Item%3ATechnology/tech_fe_affluence_2
+https://stellarisdb.com/technologies/tech-psionic-theory
+https://stellarisdb.com/technologies/tech-global-production-strategy
+巨像　https://qunxing.huijiwiki.com/wiki/Data%3AAscension_perks/ap_colossus.json
+戴森球　https://qunxing.huijiwiki.com/wiki/%E9%A3%9E%E5%8D%87%E5%A4%A9%E8%B5%8B%2F%E5%B8%B8%E8%A7%84%E9%A3%9E%E5%8D%87
+物质解压器　https://qunxing.huijiwiki.com/wiki/%E9%A3%9E%E5%8D%87%E5%A4%A9%E8%B5%8B%2F%E5%B8%B8%E8%A7%84%E9%A3%9E%E5%8D%87
+环形区段　https://qunxing.huijiwiki.com/wiki/%E9%A3%9E%E5%8D%87%E5%A4%A9%E8%B5%8B%2F%E5%B8%B8%E8%A7%84%E9%A3%9E%E5%8D%87
+L-星门启动　https://qunxing.huijiwiki.com/wiki/%E7%81%B0%E8%9B%8A%E9%A3%8E%E6%9A%B4
+熵递归　https://qunxing.huijiwiki.com/wiki/%E8%A7%86%E7%95%8C%E4%BF%A1%E5%8F%B7
+学说：奇异循环　https://qunxing.huijiwiki.com/wiki/%E8%A7%86%E7%95%8C%E4%BF%A1%E5%8F%B7
+欧米伽理论　https://qunxing.huijiwiki.com/wiki/%E8%A7%86%E7%95%8C%E4%BF%A1%E5%8F%B7
+灵能光环　https://qunxing.huijiwiki.com/wiki/%E9%A3%9E%E5%8D%87%E5%A4%A9%E8%B5%8B/%E9%A3%9E%E5%8D%87%E8%B7%AF%E7%BA%BF/%E7%81%B5%E8%83%BD%E9%A3%9E%E5%8D%87/%E7%81%B5%E8%83%BD%E5%85%89%E7%8E%AF
+光环共鸣　https://qunxing.huijiwiki.com/wiki/%E9%A3%9E%E5%8D%87%E5%A4%A9%E8%B5%8B/%E9%A3%9E%E5%8D%87%E8%B7%AF%E7%BA%BF/%E7%81%B5%E8%83%BD%E9%A3%9E%E5%8D%87/%E7%81%B5%E8%83%BD%E5%85%89%E7%8E%AF
+灵能光环增强　https://qunxing.huijiwiki.com/wiki/%E9%A3%9E%E5%8D%87%E5%A4%A9%E8%B5%8B/%E9%A3%9E%E5%8D%87%E8%B7%AF%E7%BA%BF/%E7%81%B5%E8%83%BD%E9%A3%9E%E5%8D%87/%E7%81%B5%E8%83%BD%E5%85%89%E7%8E%AF
+灵能跃迁引擎　https://qunxing.huijiwiki.com/wiki/%E8%99%9A%E5%A2%83%E6%89%80%E9%93%B8
+灵能护盾　https://qunxing.huijiwiki.com/wiki/%E8%99%9A%E5%A2%83%E6%89%80%E9%93%B8
+预知接口　https://qunxing.huijiwiki.com/wiki/%E8%99%9A%E5%A2%83%E6%89%80%E9%93%B8
+物现引擎　https://qunxing.huijiwiki.com/wiki/Data%3AEvents/shroud_forged.30.json
+亚空间引擎　https://qunxing.huijiwiki.com/wiki/Item%3ACivics/civic_eager_explorers
+虫灾导弹　https://qunxing.huijiwiki.com/wiki/%E8%99%AB%E7%BE%A4%E5%A4%A9%E7%81%BE
+虫群产卵池　https://qunxing.huijiwiki.com/wiki/%E8%99%AB%E7%BE%A4%E5%A4%A9%E7%81%BE
+人造龙鳞装甲　https://qunxing.huijiwiki.com/wiki/%E5%A4%A9%E9%BE%99
+巴奥有机工厂　https://qunxing.huijiwiki.com/wiki/%E5%85%88%E9%A9%B1%E8%80%85
+赛博勒克斯采矿核心　https://qunxing.huijiwiki.com/wiki/%E5%85%88%E9%A9%B1%E8%80%85
+伊拉斯人海军船坞　https://qunxing.huijiwiki.com/wiki/%E5%85%88%E9%A9%B1%E8%80%85
+第一联盟归档办公室　https://qunxing.huijiwiki.com/wiki/%E5%85%88%E9%A9%B1%E8%80%85
+沃陶姆现实计算机　https://qunxing.huijiwiki.com/wiki/%E5%85%88%E9%A9%B1%E8%80%85
+尤特天文干涉仪　https://qunxing.huijiwiki.com/wiki/%E5%85%88%E9%A9%B1%E8%80%85
+泽珞风暴投射器　https://qunxing.huijiwiki.com/wiki/%E5%85%88%E9%A9%B1%E8%80%85
+指数学习理论　https://qunxing.huijiwiki.com/wiki/%E5%AE%87%E5%AE%99%E5%88%9B%E7%94%9F
+可缩放储备池计算　https://qunxing.huijiwiki.com/wiki/%E5%AE%87%E5%AE%99%E5%88%9B%E7%94%9F
+暗物质能源　https://qunxing.huijiwiki.com/wiki/%E5%AE%87%E5%AE%99%E5%88%9B%E7%94%9F
+重力笔刷　https://qunxing.huijiwiki.com/wiki/%E5%AE%87%E5%AE%99%E5%88%9B%E7%94%9F
+密语护航舰　https://qunxing.huijiwiki.com/wiki/%E5%AE%87%E5%AE%99%E5%88%9B%E7%94%9F
+神秘解码器　https://qunxing.huijiwiki.com/wiki/%E7%A5%9E%E7%A7%98%E5%A0%A1%E5%9E%92
+暗物质推进　https://qunxing.huijiwiki.com/wiki/%E5%AE%87%E5%AE%99%E5%88%9B%E7%94%9F
+无限理论课题　https://qunxing.huijiwiki.com/wiki/%E5%AE%87%E5%AE%99%E5%88%9B%E7%94%9F
+神秘战巡舰　https://qunxing.huijiwiki.com/wiki/%E5%AE%87%E5%AE%99%E5%88%9B%E7%94%9F
+神秘编码器　https://qunxing.huijiwiki.com/wiki/%E7%A5%9E%E7%A7%98%E5%A0%A1%E5%9E%92
+暗物质偏导护盾　https://qunxing.huijiwiki.com/wiki/%E5%AE%87%E5%AE%99%E5%88%9B%E7%94%9F
+现实法则　https://qunxing.huijiwiki.com/wiki/%E5%AE%87%E5%AE%99%E5%88%9B%E7%94%9F
+悖论泰坦舰　https://qunxing.huijiwiki.com/wiki/%E5%AE%87%E5%AE%99%E5%88%9B%E7%94%9F
+应用无限课题　https://qunxing.huijiwiki.com/wiki/%E5%AE%87%E5%AE%99%E5%88%9B%E7%94%9F
+新生宇宙　https://qunxing.huijiwiki.com/wiki/%E5%AE%87%E5%AE%99%E5%88%9B%E7%94%9F
+纳米修复系统　https://qunxing.huijiwiki.com/wiki/%E5%AE%87%E5%AE%99%E5%88%9B%E7%94%9F
+纳米机关炮　https://qunxing.huijiwiki.com/wiki/%E5%AE%87%E5%AE%99%E5%88%9B%E7%94%9F
+纳米高射炮　https://qunxing.huijiwiki.com/wiki/%E5%AE%87%E5%AE%99%E5%88%9B%E7%94%9F
+超空间移动　https://qunxing.huijiwiki.com/wiki/%E6%88%90%E5%B0%B1
+方舟建造　https://qunxing.huijiwiki.com/wiki/%E6%B8%B8%E7%89%A7DLC%E8%B5%B7%E6%BA%90
+灵能理论　https://qunxing.huijiwiki.com/wiki/Data%3ATechnology/tech_psionic_theory.json
+裂隙探球　https://qunxing.huijiwiki.com/wiki/%E6%98%9F%E7%95%8C%E8%A3%82%E9%9A%99
+文化特使船　https://qunxing.huijiwiki.com/wiki/Data%3ATechnology/tech_cultural_envoys.json
+高维武器　https://qunxing.huijiwiki.com/wiki/%E5%BC%82%E6%AC%A1%E5%85%83%E5%85%A5%E4%BE%B5%E8%80%85
+水晶复合镀层　https://qunxing.huijiwiki.com/wiki/%E6%99%B6%E6%80%81%E5%AE%9E%E4%BD%93
+水晶锻造镀层　https://qunxing.huijiwiki.com/wiki/Data%3ATechnology/tech_crystal_armor_2.json
+采矿无人机激光　https://qunxing.huijiwiki.com/wiki/%E8%BF%9C%E5%8F%A4%E9%87%87%E7%9F%BF%E6%97%A0%E4%BA%BA%E6%9C%BA
+雷云导线　https://qunxing.huijiwiki.com/wiki/%E8%99%9A%E7%A9%BA%E4%B9%8B%E4%BA%91
+密文颚蚁　https://qunxing.huijiwiki.com/wiki/%E8%88%B0%E8%88%B9
+困境织蛛　https://qunxing.huijiwiki.com/wiki/%E8%88%B0%E8%88%B9
+迷宫孵后　https://qunxing.huijiwiki.com/wiki/%E8%88%B0%E8%88%B9
+神秘刺蜂　https://qunxing.huijiwiki.com/wiki/%E8%88%B0%E8%88%B9
+太虚光束　https://qunxing.huijiwiki.com/wiki/%E4%BA%8B%E4%BB%B6%E9%93%BE/%E4%BC%A0%E9%80%81%E9%97%A8
