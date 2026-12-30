@@ -1,0 +1,153 @@
+/* Touch layout uses the actual usable WebView size, including split screens. */
+:root{--panel:clamp(332px,33.5vw,482px);-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+button,a{touch-action:manipulation}
+button{user-select:none}
+img{-webkit-user-drag:none}
+body{overscroll-behavior:none}
+#info,.pop,dialog,#table{overscroll-behavior:contain}
+#info{position:relative;inset:auto;box-shadow:none;width:var(--panel)}
+header,nav,footer{padding-inline:clamp(10px,1.45vw,22px);gap:10px}
+header{height:60px}
+nav{height:50px}
+footer{height:36px;gap:7px}
+.finder{min-width:0;flex:1 1 auto;order:0;max-width:420px}
+.finder input{font-size:15px;min-width:0}
+#results{max-height:calc(100dvh - 70px)}
+.tools .icon,.tools .tool,#views .tool{min-width:42px;min-height:40px}
+#save{display:flex;min-width:30px;min-height:40px}
+#save i{width:8px;height:8px}
+.tab{padding:0 3px}
+#tabs{gap:clamp(12px,1.7vw,28px)}
+.seg button{height:34px;min-width:40px}
+#legend{margin-left:auto;min-height:32px}
+.hints{margin-left:auto;white-space:nowrap}
+#mapTools .zoom{bottom:12px;left:12px;padding:1px;height:42px}
+.zoom .icon,.zoom #zoom{height:38px;min-width:40px}
+#mapTools .mini{right:12px;bottom:12px}
+.mini button{width:34px;height:32px}
+#mini{width:134px;height:74px}
+.mini.collapsed #mini{display:none}
+#info .infobar .icon,.toolbar .icon,.archive .icon{height:40px;width:40px}
+#info .headline{margin:8px 0 12px}
+#info .detail,.cover{padding-inline:15px}
+#info .stats{margin:12px 0}
+#info .actions button{height:44px}
+#info .titleline button,.footlinks button,.footlinks a,.flow-toggle,.pair .icon{min-height:34px}
+dialog{max-height:94dvh}
+#dialog input{font-size:16px}
+#popover{max-height:calc(100dvh - 18px)}
+#popover .entry,#results .entry{min-height:44px}
+#popover.filter{max-height:calc(100dvh - 14px)}
+#toast{bottom:48px;max-width:88vw;width:max-content}
+#toast button{min-width:44px;height:30px}
+td .check,td .star{min-width:32px;height:32px}
+td:nth-child(3),th:nth-child(3),td:nth-child(5),th:nth-child(5){display:table-cell}
+table{min-width:560px}
+@media(max-width:1060px),(max-height:520px){
+ :root{--panel:clamp(331px,41vw,372px)}
+ header{height:49px;flex-wrap:nowrap;gap:8px;padding-block:0}
+ .logo{width:30px;height:32px}h1{font-size:17px;letter-spacing:1px}
+ .brand{gap:5px}
+ .finder{height:36px;padding:0 9px;gap:6px;max-width:350px}
+ .finder input{font-size:14px}
+ .tools{gap:1px}
+ .tools .tool,.tools .icon{padding:0 8px;width:auto}
+ .tools .box b{max-width:74px}
+ #save{gap:0;padding:0 7px;min-width:24px}
+ #save span,.version,#views .seg span,.tab em{display:none}
+ #import span{display:inline}
+ nav{height:44px}
+ #tabs{gap:14px}.tab{font-size:13px;gap:5px;padding-inline:1px}
+ .tab>.ico{width:17px;height:17px}
+ .seg{padding:1px;margin-left:3px}
+ .seg button{padding:0 6px;height:33px}
+ footer{height:30px;font-size:11.5px}
+ #legend{min-height:28px;height:28px}
+ #progress{gap:7px}#progress small{display:inline}
+ #results{position:fixed;left:clamp(8px,15vw,180px);top:47px;width:min(510px,80vw);min-width:0;max-height:calc(100dvh - 54px)}
+ #info .detail,.cover{padding-inline:12px}
+ #table{padding:0 8px}
+ #info .headline img{width:46px;height:46px}
+ #info .headline{gap:10px}
+ #info .headline h2{font-size:18px}
+ #info .headline small{font-size:12px}
+ .hints{display:none}
+ .flow-node{font-size:12px}
+ .flow-view{--gap:30px}
+}
+@media(max-height:520px){
+ #tiers{height:30px;background:linear-gradient(#0b1627 0%,#0b1627fa 77%,#0b1627aa)}
+ .tier{top:7px;font-size:12px}
+ #routebar{top:31px;padding:5px 10px;gap:8px;max-width:96%;font-size:12px}
+ #routebar b{overflow:hidden;text-overflow:ellipsis}
+ #mapTools .zoom{bottom:7px;left:8px;height:37px}
+ #mapTools .mini{bottom:7px;right:8px}
+ .zoom .icon,.zoom #zoom{min-width:36px;height:34px}
+ .mini.collapsed button{height:35px;width:36px}
+ #info .cover{padding-top:9px;position:relative}
+ #info .infobar{position:absolute;top:5px;right:14px}
+ #info .infobar span{display:none}
+ #info .infobar .icon{height:39px;width:39px;background:#0a1729bb}
+ #info .headline{margin:0 30px 7px 0;min-height:40px}
+ #info .headline img{width:39px;height:39px}
+ #info .headline h2{font-size:16px}
+ #info .headline small{margin-top:1px;font-size:11px}
+ #info .tags{gap:4px}
+ #info .tag{font-size:11px;padding:2px 6px}
+ #info .stats{margin:6px 0;padding:5px 0}
+ #info .stats>div,#info .stats>div>div{display:flex;gap:6px;align-items:center}
+ #info .stats>div+div{padding-left:10px}
+ #info .stats .ico{width:15px;height:15px}
+ #info .stats strong{font-size:14px}
+ #info .stats small{font-size:11px}
+ .research-effects{margin-bottom:7px}
+ .research-effects>.titleline{margin:0 0 3px}
+ .effects{line-height:1.42;gap:1px}
+ #info .actions button{height:39px}
+ #info .detail>.actions{padding:4px 0 6px}
+ #info .detail{padding-bottom:10px}
+ #info .footlinks{padding-bottom:4px}
+ .flow-dialog .toolbar{padding:9px 0}
+ .flow-dialog .flow-cols{top:50px}
+ .flow-dialog .flow-root{margin:7px 0}
+ #toast{bottom:9px;padding:6px 13px}
+}
+@media(max-height:356px){
+ header{height:43px}nav{height:40px}footer{height:28px}
+ #info .headline{margin-bottom:4px}
+ #info .cover{padding-top:6px}
+ #info .headline small{font-size:10px}
+ #info .stats{margin:4px 0;padding:4px 0}
+}
+@media(max-width:800px){
+ #views .tool span,#profileName,#archives svg:last-child,#import span{display:none}
+ .tools .tool,.tools .icon{width:40px;min-width:40px;padding:0}
+ #progress small{display:none}
+ .tab .ico{display:block}
+ .seg button{min-width:37px}
+ #views .tool{min-width:36px}
+ #tabs{gap:10px}
+}
+@media(max-width:650px){
+ #info{position:absolute;inset:0 0 0 auto;width:min(354px,91vw);box-shadow:-8px 0 18px #000a}
+ .tab .ico,h1,#save{display:none}
+ #tabs{gap:8px}.tab{font-size:12px}
+ .finder input{font-size:13px}
+ #results{left:4vw;width:92vw}
+ #progress>i{display:none}
+ #views .tool,.seg button{min-width:32px}
+}
+@media(max-width:445px){
+ header,nav{padding-inline:6px;gap:5px}
+ .tools .tool,.tools .icon{width:32px;min-width:32px}
+ .brand{display:none}
+ nav{overflow-x:auto}
+ #tabs{gap:8px}
+ #views{margin-left:auto}
+ #views .tool,.seg button{min-width:30px}
+}
+@media(max-height:235px){
+ footer{display:none}
+ .finder:focus-within{position:fixed;top:3px;left:5vw;max-width:none;width:90vw;z-index:20}
+ #results{left:5vw;top:40px;width:90vw;max-height:calc(100dvh - 44px)}
+}
